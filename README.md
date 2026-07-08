@@ -1,34 +1,39 @@
-# Car Price Prediction with Machine Learning
+# 🚗 Car Price Prediction with Machine Learning
+
+[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Regression-blue.svg)](#)
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit-orange.svg)](#)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](#)
+[![CodeAlpha](https://img.shields.io/badge/Internship-CodeAlpha-purple.svg)](#)
 
 Welcome to the **Car Price Prediction Portal**! This is a premium machine learning web application built to predict the resale value of used cars using the Vehicle Dataset from Cardekho. The application features interactive exploratory data analysis, real-time hyperparameter tuning, model performance evaluation, and instant single-vehicle price predictions.
 
 ---
 
-## GitHub Repository Details
+## 🏷️ GitHub Repository Details
 
 If you are uploading this project to GitHub, use the following details:
 
 *   **Repository Name**: `CodeAlpha_Car_Price_Prediction`
-*   **Description**: A premium used car price prediction dashboard built with Streamlit and Scikit-Learn to train regression models dynamically, visualize market depreciation, and run interactive predictions.
+*   **Description**: 🚗 Used Car Price Prediction Dashboard built with Streamlit and Scikit-Learn to train regression models dynamically, visualize market depreciation, and run interactive predictions.
 *   **Repository Topics / Tags**: `machine-learning`, `regression`, `streamlit`, `python`, `data-science`, `random-forest`, `gradient-boosting`, `data-analysis`, `codealpha`
 
 ---
 
-## Features
+## 🚀 Features
 
-*   **Real-Time Price Predictor**:
+*   **⚡ Real-Time Price Predictor**:
     *   Input key vehicle details (Year, Present Ex-Showroom Price, Kilometers Driven, Fuel Type, Seller Type, Transmission, and Previous Owners).
     *   Instantly calculates the predicted selling price, value depreciation, and price retention ratio.
     *   Displays a dynamic visual gauge chart comparing the predicted price against the showroom value.
 
-*   **Exploratory Data Analysis (EDA)**:
+*   **📊 Exploratory Data Analysis (EDA)**:
     *   Dataset statistics snapshots.
     *   Interactive Plotly scatter plots showcasing the relationship between Showroom Price and Selling Price.
     *   Bar charts representing average selling prices across Fuel Types.
     *   Scatter plots displaying value depreciation over the vehicle's age.
     *   Box plots indicating the price impact of Seller Type and Transmission choices.
 
-*   **Model Trainer & Evaluation Lab**:
+*   **⚙️ Model Trainer & Evaluation Lab**:
     *   Supports 5 regression algorithms:
         *   **Random Forest**
         *   **Gradient Boosting**
@@ -38,11 +43,11 @@ If you are uploading this project to GitHub, use the following details:
     *   Interactive hyperparameter tuning sliders (number of estimators, max depth, learning rate, regularization alpha).
     *   Displays key performance metrics: R-squared score ($R^2$), Mean Absolute Error (MAE), Mean Squared Error (MSE), and Root Mean Squared Error (RMSE).
     *   Visualizes actual vs. predicted prices and residual error distributions.
-    *   **Benchmarking**: Train and compare all 5 algorithms dynamically in a single click.
+    *   **🏆 Benchmarking**: Train and compare all 5 algorithms dynamically in a single click.
 
 ---
 
-## Directory Structure
+## 📁 Directory Structure
 
 ```
 Car Price Prediction with Machine Learning/
@@ -59,7 +64,7 @@ Car Price Prediction with Machine Learning/
 
 ---
 
-## Setup & Execution
+## 🛠️ Setup & Execution
 
 This application requires Python 3.8+ installed on your system.
 
