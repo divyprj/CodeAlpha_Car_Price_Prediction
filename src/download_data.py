@@ -3,7 +3,12 @@ import urllib.request
 
 def download_dataset():
     url = "https://raw.githubusercontent.com/sumit0072/Car-Price-Prediction-Project/master/car%20data.csv"
-    output_path = "car data.csv"
+    
+    # Resolve path to data/ folder relative to repository root
+    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    output_dir = os.path.join(base_dir, "data")
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "car data.csv")
     
     print(f"Downloading dataset from: {url}")
     try:
