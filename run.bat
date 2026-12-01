@@ -9,7 +9,7 @@ echo Starting Car Price Prediction App...
 echo Using Python: %PYTHON_PATH%
 echo ===================================================
 
-%PYTHON_PATH% -m streamlit run app.py
+%PYTHON_PATH% -m streamlit run src/app.py
 
 if %ERRORLEVEL% neq 0 (
     echo.
