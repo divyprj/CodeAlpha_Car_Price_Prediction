@@ -1,3 +1,4 @@
+import os
 import pandas as pd
 import numpy as np
 from sklearn.model_selection import train_test_split
@@ -9,8 +10,13 @@ from sklearn.linear_model import LinearRegression, Ridge
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.metrics import r2_score, mean_absolute_error, mean_squared_error
 
-def load_data(file_path="car data.csv"):
+def load_data(file_path=None):
     """Loads the Car Price dataset and performs basic feature engineering."""
+    if file_path is None:
+        # Resolve path relative to repository root
+        base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        file_path = os.path.join(base_dir, "data", "car data.csv")
+        
     df = pd.read_csv(file_path)
     
     # Calculate vehicle age based on the current year (2026)

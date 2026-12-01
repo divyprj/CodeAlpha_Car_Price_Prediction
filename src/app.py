@@ -1,9 +1,13 @@
+import sys
+import os
 import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
-import os
+
+# Resolve module path for src/ folder
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from model import load_data, train_model
 
 # Page configuration
@@ -159,7 +163,9 @@ def get_data(file_path):
         return None
     return load_data(file_path)
 
-CSV_PATH = "car data.csv"
+# Resolve path relative to repository root
+base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CSV_PATH = os.path.join(base_dir, "data", "car data.csv")
 df_raw = get_data(CSV_PATH)
 
 # If dataset doesn't exist, show helper screen
@@ -171,7 +177,7 @@ if df_raw is None:
     </div>
     """, unsafe_allow_html=True)
     
-    st.error("⚠️ The dataset `car data.csv` was not found in the project directory!")
+    st.error("⚠️ The dataset `car data.csv` was not found in the `data/` directory!")
     st.info("💡 Running the setup will automatically download the dataset.")
     
     if st.button("Download Dataset & Setup Project Now"):
