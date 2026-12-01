@@ -10,6 +10,7 @@ echo Using Python: %PYTHON_PATH%
 echo ===================================================
 
 %PYTHON_PATH% -m pip install -r requirements.txt
+%PYTHON_PATH% -m pip install pytest
 
 if %ERRORLEVEL% neq 0 (
     echo.
@@ -22,7 +23,7 @@ echo.
 echo ===================================================
 echo Fetching dataset...
 echo ===================================================
-%PYTHON_PATH% download_data.py
+%PYTHON_PATH% src/download_data.py
 
 if %ERRORLEVEL% neq 0 (
     echo.

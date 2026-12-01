@@ -10,6 +10,7 @@ echo Using Python: %PYTHON_PATH%
 echo ===================================================
 
 %PYTHON_PATH% -m pip uninstall -y -r requirements.txt
+%PYTHON_PATH% -m pip uninstall -y pytest
 
 if %ERRORLEVEL% neq 0 (
     echo.
